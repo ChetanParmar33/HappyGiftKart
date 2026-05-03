@@ -1,0 +1,46 @@
+.category-circle-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.category-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: #FFF4F6;
+  overflow: hidden;
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.category-circle-wrapper:hover .category-circle {
+  border-color: #F80A4A;
+}
+
+.category-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.category-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1F1F1F;
+}
+
+@media (max-width: 768px) {
+  .category-circle {
+    width: 80px;
+    height: 80px;
+  }
+  .category-name {
+    font-size: 12px;
+  }
+}

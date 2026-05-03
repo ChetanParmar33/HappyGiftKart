@@ -1,0 +1,24 @@
+.section-title-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 24px;
+  margin-top: 40px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1F1F1F;
+  margin: 0;
+}
+
+.view-all-link {
+  font-size: 14px;
+  color: #666666;
+  text-decoration: underline;
+}
+
+.view-all-link:hover {
+  color: #F80A4A;
+}
