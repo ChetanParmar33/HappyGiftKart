@@ -1,4 +1,4 @@
-# Frontend Coding Standards
+    # Frontend Coding Standards
 
 ## Purpose
 
@@ -20,6 +20,7 @@ This document defines the coding standards that Gooku must follow for frontend w
 - Keep API logic outside UI components whenever the project already has service modules.
 - Use React Router DOM `<Link />` where appropriate.
 - Avoid unnecessary re-renders.
+- **Layouts & Grids**: Always use `react-bootstrap` for layout structures (`Container`, `Row`, `Col`). Do not use Ant Design grid components. This is a STRICT requirement for all pages and components. Every main page section must be structured using these components.
 
 ## TypeScript Rules
 
@@ -58,7 +59,7 @@ Use Ant Design for:
 - Spinners
 - Empty states
 
-- **Mandatory**: Always check for a standardized wrapper component (with a `C` prefix, e.g., `CDivider`, `CButton`, `CModal`, `CSectionHeader`) in `src/components/antd-components/` before using a direct Ant Design component or creating a local styled wrapper.
+- **Mandatory**: Always check for a standardized wrapper component (with a `C` prefix, e.g., `CButton`, `CInput`, `CImage`, `CTable`) in `src/components/Cantdcomponent/` before using a direct Ant Design component or creating a local styled wrapper. If it does not exist, create it inside the `Cantdcomponent` folder.
 - Use the shared `C` components to ensure consistent styling (borders, margins, fonts) across the entire project.
 
 Do not replace Ant Design with random custom UI for standard controls.

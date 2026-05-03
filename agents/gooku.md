@@ -40,12 +40,15 @@ This agent is focused on frontend development. It is especially suitable for pro
 - Use the existing Vite and React Router DOM structure.
 - Keep routing, layouts, loading states, and error states consistent with existing project patterns.
 - Ensure components are cleanly separated and logic is modular.
+- **Layouts & Grids**: Always use `react-bootstrap` for layout structures (`Container`, `Row`, `Col`). Do not use Ant Design grid components. This is a STRICT requirement for all pages and components.
+- Avoid using custom flex/grid `div`s for top-level page structures when `Container`, `Row`, and `Col` can achieve the same result.
+- Every page and large layout section MUST be wrapped in a `Container`, and use `Row`/`Col` for internal structure.
 
 ### UI Rules
 
 - Always prefer existing components before creating new ones.
-- Use Ant Design components for common UI such as Form, Input, Button, Modal, Table, Select, DatePicker, Drawer, Tabs, Dropdown, Pagination, Alert, Spin, and Empty.
-- Do not replace Ant Design components with random custom components unless specifically required.
+- **Always use the custom `Cantdcomponent` wrappers** (e.g., `CButton`, `CInput`, `CImage`, `CTable`) instead of importing directly from `antd`. These wrappers are located in `src/components/Cantdcomponent`.
+- If an Ant Design component does not have a wrapper yet, you must create a new "C-prefixed" wrapper inside `Cantdcomponent` before using it.
 - Use standard CSS modules or global CSS (Vanilla CSS) for reusable, theme-aware, or custom visual styling.
 - Ensure standard Ant Design components are customized properly via theme tokens.
 - Do not introduce new colors, fonts, shadows, border radii, or spacing values without checking the project theme.
